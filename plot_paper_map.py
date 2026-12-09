@@ -13,7 +13,6 @@ from matplotlib.colors import LogNorm
 from matplotlib import colors
 from matplotlib import colormaps
 from plot_tools import predictors_source_locations
-import geopandas as gpd
 from shapely.geometry import Polygon
 from matplotlib.colors import LightSource
 import scienceplots
