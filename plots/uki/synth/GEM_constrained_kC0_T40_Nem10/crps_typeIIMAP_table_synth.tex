@@ -1,0 +1,26 @@
+\begin{table}[H]
+\caption{\textbf{Evaluation metric and scores for synthetic cases}. The negative type-II MAP objective $\ell(q, \boldsymbol{\psi})$ for sampling distribution $q$ and hyperparameters $\bpsi$, and the skill score of the mean continuous ranked probability score (CRPSS) for the rolling average of all flights comparing prior, UKI- and GEM-UKI posterior scores for each modality separately and all modalities combined (Tot.). The window size was set to 10.}
+\label{tab:crpss_typeiimap_synth}
+\begin{tabular}{cccccccccccc}
+\toprule
+ & \multicolumn{3}{c}{Neg. type-II MAP objective} & \multicolumn{8}{c}{CRPSS} \\
+ & Prior & UKI & GEM-UKI & \multicolumn{4}{c}{UKI} & \multicolumn{4}{c}{GEM-UKI} \\
+ & $\ell(p_0, \boldsymbol{\psi}_0)$ & $\ell(p, \boldsymbol{\psi}_0)$ & $\ell(p, \boldsymbol{\psi}_{N_\mathrm{EM}})$ & $\phi_{0}$ & $U_{0}$ & $c_{0}$ & $\mathrm{Tot.}_{0}$ & $\phi_{N_\mathrm{EM}}$ & $U_{N_\mathrm{EM}}$ & $c_{N_\mathrm{EM}}$ & $\mathrm{Tot.}_{N_\mathrm{EM}}$ \\
+F# &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+1 & $1.4 \times 10^{5}$ & $1.2 \times 10^{3}$ & $4.1 \times 10^{2}$ & 0.79 & 0.96 & 0.97 & 0.91 & 0.82 & 0.96 & 0.98 & 0.92 \\
+2 & $1.4 \times 10^{5}$ & $1.2 \times 10^{3}$ & $7.0 \times 10^{2}$ & 0.79 & 0.97 & 0.97 & 0.91 & 0.82 & 0.97 & 0.98 & 0.92 \\
+3 & $2.1 \times 10^{5}$ & $9.9 \times 10^{2}$ & $5.3 \times 10^{2}$ & 0.76 & 0.97 & 0.97 & 0.90 & 0.78 & 0.97 & 0.98 & 0.91 \\
+4 & $8.6 \times 10^{4}$ & $8.3 \times 10^{2}$ & $2.0 \times 10^{2}$ & 0.75 & 0.94 & 0.97 & 0.89 & 0.79 & 0.95 & 0.98 & 0.90 \\
+5 & $3.0 \times 10^{5}$ & $7.5 \times 10^{2}$ & $2.4 \times 10^{2}$ & 0.77 & 0.97 & 0.97 & 0.90 & 0.79 & 0.97 & 0.98 & 0.91 \\
+6 & $8.1 \times 10^{4}$ & $9.3 \times 10^{2}$ & $4.1 \times 10^{2}$ & 0.91 & 0.92 & 0.97 & 0.93 & 0.91 & 0.93 & 0.98 & 0.94 \\
+7 & $9.7 \times 10^{4}$ & $8.3 \times 10^{2}$ & $3.7 \times 10^{2}$ & 0.95 & 0.92 & 0.97 & 0.95 & 0.95 & 0.92 & 0.97 & 0.95 \\
+8 & $1.1 \times 10^{5}$ & $1.1 \times 10^{3}$ & $4.1 \times 10^{2}$ & 0.92 & 0.94 & 0.97 & 0.95 & 0.93 & 0.94 & 0.98 & 0.95 \\
+9 & $2.5 \times 10^{5}$ & $1.3 \times 10^{3}$ & $5.4 \times 10^{2}$ & 0.92 & 0.97 & 0.97 & 0.95 & 0.93 & 0.97 & 0.98 & 0.96 \\
+10 & $8.8 \times 10^{4}$ & $1.0 \times 10^{3}$ & $3.9 \times 10^{2}$ & 0.84 & 0.94 & 0.97 & 0.92 & 0.86 & 0.94 & 0.98 & 0.93 \\
+11 & $1.3 \times 10^{5}$ & $9.0 \times 10^{2}$ & $3.2 \times 10^{2}$ & 0.82 & 0.96 & 0.97 & 0.92 & 0.84 & 0.96 & 0.98 & 0.93 \\
+12 & $8.6 \times 10^{4}$ & $7.3 \times 10^{2}$ & $1.5 \times 10^{2}$ & 0.84 & 0.94 & 0.97 & 0.92 & 0.86 & 0.95 & 0.98 & 0.93 \\
+13 & $1.0 \times 10^{5}$ & $8.8 \times 10^{2}$ & $2.0 \times 10^{2}$ & 0.84 & 0.94 & 0.97 & 0.92 & 0.86 & 0.94 & 0.98 & 0.92 \\
+\bottomrule
+\end{tabular}
+\end{table}
